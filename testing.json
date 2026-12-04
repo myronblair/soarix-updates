@@ -1,10 +1,13 @@
 {
   "channel": "testing",
-  "version": "0.3.8",
+  "version": "0.3.9",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
-  "released": "2026-11-27",
+  "released": "2026-12-04",
   "notes": [
+    "Remote login over SSH: the new soarix-ssh command (sudo soarix-ssh on, off or status) turns it on and opens the firewall; the desktop has a Remote login (SSH) switch in System Information",
+    "Desktop: the power button works again while someone is logged in",
+    "Desktop: a basic graphics fallback when there is no usable graphics chip (a virtual machine without 3D, or a chip without a driver)",
     "Notifications, the terminal, the login screen and the app drawer now share the Soarix look, and Appearance keeps them in step with your theme",
     "The app drawer has a Favorites row at the top; pin the apps you use most",
     "Settings: a new Workspaces card chooses a fixed number of workspaces or lets them grow as needed",
