@@ -1,10 +1,13 @@
 {
   "channel": "stable",
-  "version": "0.3.9",
+  "version": "0.3.10",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
-  "released": "2026-12-04",
+  "released": "2026-12-17",
   "notes": [
+    "Rebuilt from scratch on the newest Fedora 44 packages (Linux kernel 7.3.9). This update is a one-time larger download than usual, because the whole system is new underneath; nothing needs to be reinstalled",
+    "The system now calls itself Soarix everywhere: /etc/system-release and /etc/redhat-release said \"Generic release\" before",
+    "The version shown above the text login now stays in step with every update",
     "Remote login over SSH: the new soarix-ssh command (sudo soarix-ssh on, off or status) turns it on and opens the firewall; the desktop has a Remote login (SSH) switch in System Information",
     "Desktop: the power button works again while someone is logged in",
     "Desktop: a basic graphics fallback when there is no usable graphics chip (a virtual machine without 3D, or a chip without a driver)",
