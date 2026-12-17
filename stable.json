@@ -1,10 +1,12 @@
 {
   "channel": "stable",
-  "version": "0.3.10",
+  "version": "0.3.11",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
   "released": "2026-12-17",
   "notes": [
+    "Updates now always finish installing. On computers whose start-up files share the main disk (most installs from our disk images), an update could download but not take effect after a restart",
+    "If your computer is on 0.3.10 and still shows 0.3.10 after restarting, run this once in a terminal: sudo ln -s /dev/null /etc/systemd/system/boot.automount, restart, then update again",
     "Rebuilt from scratch on the newest Fedora 44 packages (Linux kernel 7.3.9). This update is a one-time larger download than usual, because the whole system is new underneath; nothing needs to be reinstalled",
     "The system now calls itself Soarix everywhere: /etc/system-release and /etc/redhat-release said \"Generic release\" before",
     "The version shown above the text login now stays in step with every update",
