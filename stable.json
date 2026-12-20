@@ -1,10 +1,11 @@
 {
   "channel": "stable",
-  "version": "0.3.11",
+  "version": "0.3.12",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
-  "released": "2026-12-17",
+  "released": "2026-12-19",
   "notes": [
+    "Desktop: the Apps & Programs window is back. Search Flathub, install, remove and update your apps in one place (it had gone missing when the Add-ons window arrived)",
     "Updates now always finish installing. On computers whose start-up files share the main disk (most installs from our disk images), an update could download but not take effect after a restart",
     "If your computer is on 0.3.10 and still shows 0.3.10 after restarting, run this once in a terminal: sudo ln -s /dev/null /etc/systemd/system/boot.automount, restart, then update again",
     "Rebuilt from scratch on the newest Fedora 44 packages (Linux kernel 7.3.9). This update is a one-time larger download than usual, because the whole system is new underneath; nothing needs to be reinstalled",
