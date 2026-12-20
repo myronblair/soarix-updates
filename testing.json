@@ -1,10 +1,13 @@
 {
   "channel": "testing",
-  "version": "0.3.12",
+  "version": "0.3.13",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
-  "released": "2026-12-19",
+  "released": "2026-12-20",
   "notes": [
+    "Desktop: three new themes in Appearance: Midnight (true black), Graphite (neutral gray) and Paper (warm light). Apps, Soarix's own windows, the terminal, notifications and the top bar all follow the theme you pick",
+    "Desktop: the screen now turns off while the computer is locked, after the time set in Display Settings (it stayed on until you unlocked)",
+    "The installer now asks for your time zone after the computer name (press Enter for Central time); new installs used to start on New York time (arrives with the next installer ISO)",
     "Desktop: the Apps & Programs window is back. Search Flathub, install, remove and update your apps in one place (it had gone missing when the Add-ons window arrived)",
     "Updates now always finish installing. On computers whose start-up files share the main disk (most installs from our disk images), an update could download but not take effect after a restart",
     "If your computer is on 0.3.10 and still shows 0.3.10 after restarting, run this once in a terminal: sudo ln -s /dev/null /etc/systemd/system/boot.automount, restart, then update again",
