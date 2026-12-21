@@ -1,10 +1,11 @@
 {
   "channel": "testing",
-  "version": "0.3.14",
+  "version": "0.3.15",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
-  "released": "2026-12-20",
+  "released": "2026-12-21",
   "notes": [
+    "Desktop: remote desktop in a web browser, with no password. Turn on the Remote desktop (web browser) switch in the Soarix System page (or run sudo soarix-remote on), then open http://<this computer's address>:6080 from any computer on your network. It is off until you turn it on; turn it off the same way. Anyone on your network can then see and control the screen, so use it only on a network you trust",
     "Soarix Update window: license, version and updates, system updates, edition and terms of use on one page, with the same buttons and wording as the other TomTom products (Check now, Remove from this computer, Check for updates, Update now, Roll back, stable or latest channel, Install system updates); the live log opens by itself while a task runs",
     "Updates are manual: the daily update timers (Soarix and apps) are removed; nothing downloads or installs until you press Update now (or run soarix-update). New command: soarix-update channel stable|latest",
     "Desktop: three new themes in Appearance: Midnight (true black), Graphite (neutral gray) and Paper (warm light). Apps, Soarix's own windows, the terminal, notifications and the top bar all follow the theme you pick",
