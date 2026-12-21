@@ -1,10 +1,12 @@
 {
   "channel": "stable",
-  "version": "0.3.13",
+  "version": "0.3.14",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
   "released": "2026-12-20",
   "notes": [
+    "Soarix Update window: license, version and updates, system updates, edition and terms of use on one page, with the same buttons and wording as the other TomTom products (Check now, Remove from this computer, Check for updates, Update now, Roll back, stable or latest channel, Install system updates); the live log opens by itself while a task runs",
+    "Updates are manual: the daily update timers (Soarix and apps) are removed; nothing downloads or installs until you press Update now (or run soarix-update). New command: soarix-update channel stable|latest",
     "Desktop: three new themes in Appearance: Midnight (true black), Graphite (neutral gray) and Paper (warm light). Apps, Soarix's own windows, the terminal, notifications and the top bar all follow the theme you pick",
     "Desktop: the screen now turns off while the computer is locked, after the time set in Display Settings (it stayed on until you unlocked)",
     "The installer now asks for your time zone after the computer name (press Enter for Central time); new installs used to start on New York time (arrives with the next installer ISO)",
