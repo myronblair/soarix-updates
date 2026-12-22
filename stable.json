@@ -1,10 +1,12 @@
 {
   "channel": "stable",
-  "version": "0.3.19",
+  "version": "0.3.20",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
   "released": "2026-12-22",
   "notes": [
+    "Network: the first start now waits for the internet and keeps trying (about 20 minutes) instead of giving up once, and tells you to plug in a network cable or your phone's USB tethering. The download then starts by itself",
+    "Hardware and Drivers: now lists each network interface with its state and driver, and says plainly when no network adapter was found (check Onboard LAN in the BIOS, or use a USB adapter)",
     "Fixed: on some installs the new person's home folder was missing, so the desktop would not start (\"unable to set home directory\"). Soarix now creates any missing home folder before sign-in, at every start",
     "Desktop: new File Sharing window and the soarix-share command: share a folder with Windows, Mac and Linux computers, phones, TVs and StreamHoard, with people, network passwords and read or change access, like Windows sharing. Off until you turn it on. Windows 10 and 11 find the computer by name",
     "Update: while Soarix installs an update the lock screen and screen saver stay away, the install runs at low priority so the desktop keeps answering, and Soarix Update shows a progress line every 30 seconds with a clear Restart now prompt when it finishes",
