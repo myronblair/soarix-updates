@@ -1,10 +1,13 @@
 {
   "channel": "testing",
-  "version": "0.3.21",
+  "version": "0.3.22",
   "image": "licensing.tomtomenterprises.com/soarix/core",
   "tag": "latest",
-  "released": "2026-12-23",
+  "released": "2026-12-24",
   "notes": [
+    "Desktop: if the lock screen ever crashes it now comes back by itself. Before, the desktop could stay locked behind an empty screen that took no password and looked frozen",
+    "Desktop: the screen saver now covers the open app drawer (it used to start behind it)",
+    "File Sharing: adding, changing or removing a share now takes a few seconds instead of 15 or more",
     "Server: programs that are switched on later now find their folders. Postfix (mail), HAProxy and the extra PHP versions could not start on an installed computer because folders under /var were missing, and the system log service filled the log with errors. Each start now makes the missing folders and leaves existing ones alone",
     "Server: turning on the databases (soarix-server enable db) now also prepares PostgreSQL the first time, so it starts right away",
     "Server: the NSD and PowerDNS name servers now start. Turning one on with soarix-server frees port 53 for it, and turning it off gives the port back; the computer's own name lookups keep working. The PowerDNS recursor is now a separate choice (soarix-server enable recursor)",
